@@ -1,0 +1,39 @@
+[h1]Mini Health Panel – The Only Cure+ Patch[/h1]
+
+A compatibility patch that makes [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2866258937]Mini Health Panel[/url] aware of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3818733381]The Only Cure+ (Field Surgery)[/url] amputations.
+
+Without it, Mini Health Panel shows a stump as a healthy limb, can auto-hide while a stump is going septic, and has none of TOC+'s right-click actions.
+
+[h2]Features[/h2]
+[list]
+[*][b]Amputated limbs are removed from the body.[/b] The panel draws a clean body with a rounded stump for every combination of hand, forearm, upper arm, foot, calf and thigh amputations, male and female.
+[*][b]Stump status at a glance:[/b]
+[list]
+[*]Red line: fresh stump still healing (darker as it heals)
+[*]Orange line: the wound is dirty
+[*]Blinking: dirty or septic, needs cleaning. The panel won't auto-hide while it blinks.
+[*]Plain outline: healed or cauterized
+[/list]
+[*][b]Prostheses are drawn on the panel[/b] and match what you have equipped:
+[list]
+[*]Arm ends: mechanical hand, hook, knob, blade, chainsaw
+[*]Legs: peg leg or plated leg with a mechanical foot
+[*]Material tint: steel, wood, scrap, medical or cyber
+[/list]
+[*][b]Right-click menu:[/b] stumps show their healing, dirtiness and sepsis percentages, and each body part gets TOC+'s [b]Amputate[/b], [b]Clean Stump[/b] and [b]Examine Wound[/b] options. These use TOC+'s own surgery window and actions.
+[*]Muscle-strain overlays are hidden on limbs that no longer exist.
+[/list]
+
+[h2]Requirements[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2866258937]Mini Health Panel[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3818733381]The Only Cure+ (Field Surgery)[/url]
+[*]Build 42.20 or newer
+[/list]
+
+Enable all three mods. This patch loads after both automatically.
+
+[h2]Compatibility[/h2]
+It doesn't overwrite any files from either mod. It hooks Mini Health Panel's functions and reads amputation data through TOC+, so it should keep working through most updates to both mods. Safe to add to an existing save.
+
+Mod ID: MiniHealthPanelTOCPlus

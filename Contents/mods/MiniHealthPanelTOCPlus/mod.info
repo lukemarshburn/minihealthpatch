@@ -1,0 +1,11 @@
+name=Mini Health Panel - The Only Cure+ Patch
+id=MiniHealthPanelTOCPlus
+description=Makes Mini Health Panel aware of The Only Cure+ amputations: stumps, missing limbs and prostheses are drawn on the mini panel, a dirty or septic stump blinks, and the right-click menu offers Amputate, Clean Stump and Examine Wound.
+author=vultrize
+poster=poster.png
+icon=icon.png
+versionMin=42.20
+modversion=1.0.0
+require=MiniHealthPanel,TheOnlyCurePlus
+loadModAfter=MiniHealthPanel,TheOnlyCurePlus
+tags=Interface
