@@ -59,3 +59,11 @@ To publish on the Workshop, copy this folder (with its `preview.png`) to `%UserP
   ```
 
   Add `--check` to `make_body_variants.py` to only compare the regenerated intact body against the panel's art.
+
+## License
+
+The code and tools are under the [MIT License](LICENSE): you can use, modify, fork and redistribute them
+freely, as long as you keep the copyright notice (credit to vultrize).
+
+The textures in `42/media/ui/MHPTOC/` are generated from Mini Health Panel's art, so the MIT License
+doesn't cover them. Their use is up to Mini Health Panel's author.
